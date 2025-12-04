@@ -8,6 +8,7 @@ import { Input } from '../components/ui/input';
 import { Label } from '../components/ui/label';
 import { Train, Hotel, Wallet, Image as ImageIcon, Edit2, MapPin, Calendar } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { cn } from '../lib/utils';
 
 export default function Dashboard() {
   const { trip, totalSpent, remainingBudget, updateTrip, expenses } = useTrip();
