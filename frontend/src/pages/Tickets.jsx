@@ -6,7 +6,7 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, Dialog
 import { Input } from '../components/ui/input';
 import { Label } from '../components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../components/ui/select';
-import { Plus, Trash2, Edit2, Train, Plane, Clock, MapPin, Armchair } from 'lucide-react';
+import { Plus, Trash2, Edit2, Train, Plane, Clock, MapPin, Armchair, Calendar } from 'lucide-react';
 import { cn } from '../lib/utils';
 
 const TICKET_TYPES = ['Train', 'Flight', 'Bus'];
